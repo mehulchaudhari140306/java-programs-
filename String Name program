@@ -1,0 +1,14 @@
+import java.lang.*;
+import java.util.*;
+class abc{
+     public static void main(String args[])
+	{
+	   Scanner sc=new Scanner(System.in);
+	   String a,b;
+	   System.out.println("Enter Your First name");
+	   a=sc.next();
+	   System.out.println("Enter Your  Surname");
+	   b=sc.next();
+	   System.out.println(" "+a+" "+b);
+	}
+}
